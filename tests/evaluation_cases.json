@@ -1,0 +1,102 @@
+[
+  {
+    "id": "EVAL-01",
+    "input": "The collection dashboard is showing incorrect numbers.",
+    "expected": "bug"
+  },
+  {
+    "id": "EVAL-02",
+    "input": "The login page crashes with an error.",
+    "expected": "bug"
+  },
+  {
+    "id": "EVAL-03",
+    "input": "Customers are not receiving WhatsApp messages.",
+    "expected": "bug"
+  },
+  {
+    "id": "EVAL-04",
+    "input": "The dialer is very slow.",
+    "expected": "bug"
+  },
+  {
+    "id": "EVAL-05",
+    "input": "The payment report shows duplicate transactions.",
+    "expected": "bug"
+  },
+  {
+    "id": "EVAL-06",
+    "input": "Add an Excel export option.",
+    "expected": "feature"
+  },
+  {
+    "id": "EVAL-07",
+    "input": "We need an option to download reports.",
+    "expected": "feature"
+  },
+  {
+    "id": "EVAL-08",
+    "input": "Build a customer reminder workflow.",
+    "expected": "feature"
+  },
+  {
+    "id": "EVAL-09",
+    "input": "Introduce a monthly report download.",
+    "expected": "feature"
+  },
+  {
+    "id": "EVAL-10",
+    "input": "Add a bulk upload feature.",
+    "expected": "feature"
+  },
+  {
+    "id": "EVAL-11",
+    "input": "Improve agent productivity.",
+    "expected": "enhancement"
+  },
+  {
+    "id": "EVAL-12",
+    "input": "Make dashboard loading faster.",
+    "expected": "enhancement"
+  },
+  {
+    "id": "EVAL-13",
+    "input": "Optimize search performance.",
+    "expected": "enhancement"
+  },
+  {
+    "id": "EVAL-14",
+    "input": "Enhance the existing call summary.",
+    "expected": "enhancement"
+  },
+  {
+    "id": "EVAL-15",
+    "input": "The system blocks calls after 7 PM due to policy.",
+    "expected": "configuration"
+  },
+  {
+    "id": "EVAL-16",
+    "input": "Agents cannot access calling permissions.",
+    "expected": "configuration"
+  },
+  {
+    "id": "EVAL-17",
+    "input": "Calling is disabled outside approved hours.",
+    "expected": "configuration"
+  },
+  {
+    "id": "EVAL-18",
+    "input": "This is already reported in ticket ENG-100.",
+    "expected": "duplicate"
+  },
+  {
+    "id": "EVAL-19",
+    "input": "Duplicate of the existing WhatsApp issue.",
+    "expected": "duplicate"
+  },
+  {
+    "id": "EVAL-20",
+    "input": "Please investigate this problem.",
+    "expected": "needs_clarification"
+  }
+]
